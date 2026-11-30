@@ -15,6 +15,47 @@ export interface RadarIssue { label: string; items: RadarItem[] }
 
 export const radar: RadarIssue[] = [
   {
+    label: '2026/11/23～11/29',
+    items: [
+      {
+        title: 'AI 代理動手前先過安檢：Google 公開 Gemini 的層層防護',
+        date: '2026 年 11 月 17 日',
+        plain: 'Gemini 代理在執行指令、改檔案、上網送資料之前，都要先通過檢查。一般操作由固定規則快速放行；看起來可疑或風險較高的，交給另一個 AI 對照「使用者原本要求什麼」再判斷。付款、送出這類影響大的動作，會停下來請使用者確認。Google 也坦言：沒有任何偵測器能擋下所有提示注入，所以要一層一層防。',
+        why: '這就是「縱深防禦」與「人在迴圈內」：不靠單一防線，高風險動作交回給人。考題可能問：AI 代理要執行不可逆的操作時，哪種設計最安全（答案是執行前檢查加上人工確認，而不是只靠系統提示要求它小心）。',
+        code: 'L12202',
+        lesson: { label: '科目二第 8 課：AI Agent', path: 'l12/ai-agent/' },
+        source: { label: 'Google 官方部落格', url: 'https://blog.google/security/how-geminis-defense-in-depth-approach-works/' }
+      },
+      {
+        title: '問話的語氣會改變 AI 的成本：客氣提問多花最多 44% token',
+        date: '2026 年 11 月 26 日',
+        plain: '美國賓州州立大學用同一批 570 題選擇題，以七種語氣（從奉承到威脅）問四個模型。只是語氣不同，模型輸出的 token 數就可能差到 44.3%：客氣或奉承的問法，回答通常比較長；急躁、粗魯的問法，回答比較短。這是還沒經過同儕審查的預印本研究。',
+        why: '輸出 token 越多，費用越高、回應越慢。重點不是要對 AI 沒禮貌，而是提示要「中性、明確」，必要時直接限制回答長度或格式。考題常問：想降低 API 成本，可以從提示怎麼下手。',
+        code: 'L12201',
+        lesson: { label: '科目二第 1 課：大型語言模型的使用常識', path: 'l12/llm-basics/' },
+        source: { label: 'TechNews 科技新報', url: 'https://technews.tw/2026/11/26/politeness-to-ai-increases-costs/' }
+      },
+      {
+        title: '2.2 萬個「拿掉安全限制」的模型在網路上流傳',
+        date: '2026 年 11 月 29 日',
+        plain: '美國伊利諾大學與新加坡南洋理工大學調查 Hugging Face 等五個模型平台，找到 22,096 個移除或削弱拒答機制的「未審查」模型，它們更願意產生有害內容。只有約 13% 附上警示，而且模型被轉貼到其他平台後，風險標示常常就不見了；少數模型檔案甚至可能夾帶惡意程式。',
+        why: '對應「透明度」與「AI 供應鏈風險」：企業從網路下載開源模型前，要確認來源、模型說明和安全測試，不能只看下載數。考題可能問：導入開源模型時，哪一項是必要的治理步驟。',
+        code: 'L11102',
+        lesson: { label: '科目一第 9 課：AI 治理', path: 'l11/ai-governance/' },
+        source: { label: 'TechNews 科技新報', url: 'https://infosecu.technews.tw/2026/11/29/concerns-proliferation-uncensored-ai-models/' }
+      },
+      {
+        title: '讓 AI 幫忙整理訪談：抓得到大方向，卻會把不同概念混在一起',
+        date: '2026 年 11 月 29 日',
+        plain: '美國密蘇里大學用主題模型工具 BERTopic 分析 32 份護理人員訪談稿，和研究人員先前人工歸納的 12 個主題比較。AI 找到其中 11 個，但有時把不同的概念併成一個，有時又把一個主題拆得太細，也幾乎沒有找到人類漏掉的新觀點。',
+        why: '主題模型屬於非監督式學習：沒有標準答案，讓演算法自己把相似的內容歸在一起。考題常考它的限制：分出來的群組不一定有意義，需要人來解讀和驗證，不能直接當成結論。',
+        code: 'L11302',
+        lesson: { label: '科目一第 4 課：機器學習的四種學法', path: 'l11/ml-types/' },
+        source: { label: 'TechNews 科技新報', url: 'https://technews.tw/2026/11/29/ai-contextual-understanding-insufficient/' }
+      }
+    ]
+  },
+  {
     label: '2026/11/16～11/22',
     items: [
       {
