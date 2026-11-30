@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T02:43:22.025Z",
+ "updatedAt": "2026-11-30T03:01:25.983Z",
  "keepDays": 30,
  "failed": [],
  "sources": [
@@ -17,6 +17,139 @@
   }
  ],
  "items": [
+  {
+   "title": "AI 教母李飛飛立場轉向，坦言戰爭無法避免使用 AI",
+   "link": "https://technews.tw/2026/11/30/fei-fei-li-says-keeping-ai-out-of-warfare-is-not-realistic/",
+   "date": "2026-11-30T02:50:16.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "AI 蠶食流量、競爭加劇，電子報平台成長放緩",
+   "link": "https://technews.tw/2026/11/30/newsletter-platforms-face-growth-test-as-ai-competition-intensify/",
+   "date": "2026-11-30T02:40:29.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "不只為國安更要助製造業升級，Sakana AI 打造日本自研基礎模型 Sawara",
+   "link": "https://technews.tw/2026/11/30/sakana-ai-builds-sawara-for-japans-industry-and-security-needs/",
+   "date": "2026-11-30T02:20:18.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "亞馬遜加速布局自研 AI 晶片對外銷售，Trainium3 主打高性價比正面挑戰輝達",
+   "link": "https://technews.tw/2026/11/30/amazon-angles-to-take-on-nvidia-with-its-own-ai-chip-business/",
+   "date": "2026-11-30T01:50:56.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "歐元區職場AI採用率媲美美國，但投資遠遠落後",
+   "link": "https://www.ithome.com.tw/news/180875",
+   "date": "2026-11-30T01:11:57.000Z",
+   "source": "iThome",
+   "lang": "zh"
+  },
+  {
+   "title": "OpenAI控蘋果竊取其商業機密、阻止硬體供應商與其合作",
+   "link": "https://www.ithome.com.tw/news/180882",
+   "date": "2026-11-30T01:11:33.000Z",
+   "source": "iThome",
+   "lang": "zh"
+  },
+  {
+   "title": "特斯拉前工程師：AI 未必引發失業潮，反而可能催生更多「假工作」",
+   "link": "https://technews.tw/2026/11/30/former-tesla-engineer-on-ai-and-work/",
+   "date": "2026-11-30T00:45:50.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "斷網也能偷偷溝通，研究發現 AI 模型可透過 GPU 捨入誤差傳遞訊息",
+   "link": "https://technews.tw/2026/11/30/sandboxed-ai-models-can-signal-each-other-through-shared-servers/",
+   "date": "2026-11-30T00:30:54.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "孩子答對了，還是 AI 提示得太好？",
+   "link": "https://technews.tw/2026/11/30/the-evidence-base-on-ai-in-k-12/",
+   "date": "2026-11-30T00:20:43.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "逾2,300個日誌收集器缺乏身分驗證，攻擊者恐藉偽造日誌誤導AI資安調查",
+   "link": "https://www.ithome.com.tw/news/180849",
+   "date": "2026-11-30T00:11:00.000Z",
+   "source": "iThome",
+   "lang": "zh"
+  },
+  {
+   "title": "35 美元起家、單月營收飆破 11.9 萬美元！19 歲創業者不談熱情，靠 AI 網紅媒合賺進六位數",
+   "link": "https://technews.tw/2026/11/30/gen-z-entrepreneurship-mindset/",
+   "date": "2026-11-30T00:10:05.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "黃仁勳回來了，台股能再攻 5 萬點嗎？利率、AI 回報、監管 3 大變數仍未解",
+   "link": "https://finance.technews.tw/2026/11/30/can-taiwan-stock-market-reach-50000-again/",
+   "date": "2026-11-29T23:50:22.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "企業急砍 AI 預算卻替員工跳槽買單？調查揭 61% 上班族拿公司訂閱處理私事",
+   "link": "https://finance.technews.tw/2026/11/30/enterprise-ai-hybrid-public-private-use-prevention-strategies/",
+   "date": "2026-11-29T23:40:59.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "AI 代理苦於「失憶」，Graphon 獲 3,500 萬美元投資打造持久記憶",
+   "link": "https://finance.technews.tw/2026/11/30/the-pitch-deck-graphon-used-to-raise-35m-to-solve-ai-agents-amnesia/",
+   "date": "2026-11-29T23:20:13.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "Claude 過度謹慎引發爭議，AI 安全防護反成用戶眼中「破壞工作」",
+   "link": "https://infosecu.technews.tw/2026/11/29/anthropic-says-claude-was-not-trained-to-sabotage-work/",
+   "date": "2026-11-29T10:34:12.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "用 ChatGPT 整理混亂思緒的四個實用技巧，把擔憂化為具體行動",
+   "link": "https://technews.tw/2026/11/29/4-chatgpt-prompts-for-keeping-calm-during-stressful-times/",
+   "date": "2026-11-29T07:00:16.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "從 OpenAI 出走到估值 1.5 兆美元，Anthropic 阿莫迪和奧特曼的 AI 對決進入上市戰場",
+   "link": "https://technews.tw/2026/11/29/anthropic-and-openai-face-off/",
+   "date": "2026-11-29T06:30:57.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "OpenAI 反告蘋果，指控竊取商業機密、威脅製造商",
+   "link": "https://technews.tw/2026/11/29/openai-hits-back-at-apple-with-trade-secret-theft-countersuit/",
+   "date": "2026-11-29T03:34:03.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "教 AI 學會「讀空氣」值 1 億美元！ElevenLabs 收購 Kotoba，揭開日語語音模型的超高技術門檻",
+   "link": "https://finance.technews.tw/2026/11/29/elevenlabs-acquires-japanese-ai-voice-startup-kotoba/",
+   "date": "2026-11-29T03:00:59.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
   {
    "title": "研究：AI 訪談分析能抓大方向，卻易「併錯概念」忽略脈絡差異",
    "link": "https://technews.tw/2026/11/29/ai-contextual-understanding-insufficient/",
