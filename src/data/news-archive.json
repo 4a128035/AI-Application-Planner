@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T10:51:14.132Z",
+ "updatedAt": "2026-12-05T03:11:52.705Z",
  "keepDays": 30,
  "failed": [],
  "sources": [
@@ -17,6 +17,27 @@
   }
  ],
  "items": [
+  {
+   "title": "董事會調查黃仁勳及出口管制違規疑雲，輝達延後發布季度財報",
+   "link": "https://finance.technews.tw/2026/12/05/nvidia-ceo-huang-sec/",
+   "date": "2026-12-05T01:06:47.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "AI 看世界的方式和大腦不同，「反向測試」揭露關鍵落差",
+   "link": "https://technews.tw/2026/12/05/ai-may-not-work-like-the-human-brain-after-all/",
+   "date": "2026-12-04T16:00:52.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "AI 打穿加密技術疑慮升溫，比特幣單日重挫近 14% 一度跌至 5 萬美元",
+   "link": "https://www.inside.com.tw/article/43094-bitcoin-plunges-14-percent-quantum-ai-encryption-fears-coinbase-code-red-bitcoin-core",
+   "date": "2026-12-04T10:58:00.000Z",
+   "source": "INSIDE",
+   "lang": "zh"
+  },
   {
    "title": "Anthropic 論文並未破解 RSA 加密！掀網路風波後反加速後量子密碼遷移",
    "link": "https://infosecu.technews.tw/2026/12/04/anthropic-paper-leaves-rsa-encryption-intact-as-global-cybersecurity-panic-intensifies/",
@@ -294,6 +315,13 @@
    "title": "遠傳旗下數聯資安登興櫃，揭露自研AI資安技術及三大發展方向",
    "link": "https://www.ithome.com.tw/news/181034",
    "date": "2026-12-03T22:12:08.000Z",
+   "source": "iThome",
+   "lang": "zh"
+  },
+  {
+   "title": "英特爾：AI加速器走向封裝級運算系統，未來將朝40倍以上光罩尺寸封裝技術發展",
+   "link": "https://www.ithome.com.tw/news/181044",
+   "date": "2026-12-03T22:12:06.000Z",
    "source": "iThome",
    "lang": "zh"
   },
@@ -6482,27 +6510,6 @@
    "title": "Google擴大AI基礎設施投資，首度進駐懷俄明州建資料中心",
    "link": "https://www.ithome.com.tw/news/180286",
    "date": "2026-11-05T17:11:08.000Z",
-   "source": "iThome",
-   "lang": "zh"
-  },
-  {
-   "title": "OpenAI揭露AI助理個人化瓶頸，模型仍難善用過往對話",
-   "link": "https://www.ithome.com.tw/news/180267",
-   "date": "2026-11-05T00:11:49.000Z",
-   "source": "iThome",
-   "lang": "zh"
-  },
-  {
-   "title": "公路局擬擴大推動無人機AI巡檢，結合3D建模、AI影像辨識提升橋梁與邊坡養護效率",
-   "link": "https://www.ithome.com.tw/news/180263",
-   "date": "2026-11-04T21:11:26.000Z",
-   "source": "iThome",
-   "lang": "zh"
-  },
-  {
-   "title": "OpenAI收購Pierre，擴充Codex程式碼管理與審查能力",
-   "link": "https://www.ithome.com.tw/news/180257",
-   "date": "2026-11-04T17:11:01.000Z",
    "source": "iThome",
    "lang": "zh"
   }
