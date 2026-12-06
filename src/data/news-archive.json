@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T03:11:52.705Z",
+ "updatedAt": "2026-12-06T02:51:07.029Z",
  "keepDays": 30,
  "failed": [],
  "sources": [
@@ -17,6 +17,41 @@
   }
  ],
  "items": [
+  {
+   "title": "xAI 三創辦成員創立 Epochal，用 30 年網路史打造預測決策模型",
+   "link": "https://technews.tw/2026/12/06/former-xai-founders-are-launching-a-predictive-ai-startup-called-epochal/",
+   "date": "2026-12-06T02:30:15.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "JetBrains 推出自願離職方案，執行長稱 AI 改變開發方式，公司將縮編",
+   "link": "https://www.inside.com.tw/article/43105-jetbrains-voluntary-departure-support-programme-smaller-team-air-ai-agents",
+   "date": "2026-12-06T02:30:00.000Z",
+   "source": "INSIDE",
+   "lang": "zh"
+  },
+  {
+   "title": "有 AI 就不用再死記了？劍橋學者堅持要學生「背書」的理由是這個",
+   "link": "https://technews.tw/2026/12/06/cambridge-professor-explains-why-students-need-facts-in-the-ai-era/",
+   "date": "2026-12-06T02:00:31.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "AI 應用建構工具改寫軟體誕生方式，非工程師也能開發迫使企業重塑資安防線",
+   "link": "https://finance.technews.tw/2026/12/05/ai-app-builders-rewrite-software-creation-non-engineers-cybersecurity/",
+   "date": "2026-12-05T08:00:09.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "數產署釐清AI語音資料集爭議，示範語料未用於模型訓練，修正授權資訊後改採CC0重新釋出",
+   "link": "https://www.ithome.com.tw/news/181049",
+   "date": "2026-12-05T03:12:01.000Z",
+   "source": "iThome",
+   "lang": "zh"
+  },
   {
    "title": "董事會調查黃仁勳及出口管制違規疑雲，輝達延後發布季度財報",
    "link": "https://finance.technews.tw/2026/12/05/nvidia-ceo-huang-sec/",
@@ -6427,90 +6462,6 @@
    "link": "https://technews.tw/2026/11/06/nvidia-open-models-help-developers-accelerate-science-and-engineering/",
    "date": "2026-11-06T02:55:57.000Z",
    "source": "TechNews 科技新報",
-   "lang": "zh"
-  },
-  {
-   "title": "客製化財務分析，Claude「個人理財」功能在美先行",
-   "link": "https://finance.technews.tw/2026/11/06/anthropic-introduces-personal-finance-in-claude/",
-   "date": "2026-11-06T02:39:06.000Z",
-   "source": "TechNews 科技新報",
-   "lang": "zh"
-  },
-  {
-   "title": "影片製作就像聊天，Google Gemini Omni 1.2 Flash 帶來「對話式編輯」與 15 秒生成能力",
-   "link": "https://technews.tw/2026/11/06/gemini-omni-1-2-flash/",
-   "date": "2026-11-06T02:30:23.000Z",
-   "source": "TechNews 科技新報",
-   "lang": "zh"
-  },
-  {
-   "title": "美國反 AI 浪潮席捲選舉，科技巨頭被迫正視社會責任",
-   "link": "https://technews.tw/2026/11/06/anti-ai-sentiment-sweeps-through-u-s-elections-forcing-tech-giants-to-confront-their-social-responsibilities/",
-   "date": "2026-11-06T02:20:21.000Z",
-   "source": "TechNews 科技新報",
-   "lang": "zh"
-  },
-  {
-   "title": "保護貼如何賣出億元年營收？ZIFRIEND 以「零失敗」突圍紅海，再用 AI 開創成長新局",
-   "link": "https://www.inside.com.tw/article/42821-SHOPLINE&ZIFRIEND",
-   "date": "2026-11-06T02:00:00.000Z",
-   "source": "INSIDE",
-   "lang": "zh"
-  },
-  {
-   "title": "AI 交易遭遇逆風，那指創「解放日」以來最大單日跌幅",
-   "link": "https://finance.technews.tw/2026/11/06/nasdaq-posts-biggest-daily-drop-in-19-months-on-fears-of-ai-regulations/",
-   "date": "2026-11-06T01:25:57.000Z",
-   "source": "TechNews 科技新報",
-   "lang": "zh"
-  },
-  {
-   "title": "Google 續投 AI 基建，砸 170 億美元懷俄明建資料中心",
-   "link": "https://technews.tw/2026/11/06/google-invests-17-billion-ai-infrastructure-wyoming-data-center/",
-   "date": "2026-11-06T01:15:52.000Z",
-   "source": "TechNews 科技新報",
-   "lang": "zh"
-  },
-  {
-   "title": "Anthropic擴大Claude文字浮水印部署，部分舊版模型仍未支援",
-   "link": "https://www.ithome.com.tw/news/180269",
-   "date": "2026-11-06T01:11:53.000Z",
-   "source": "iThome",
-   "lang": "zh"
-  },
-  {
-   "title": "回應資料中心建設爭議，OpenAI提出用電、用水與資訊公開承諾",
-   "link": "https://www.ithome.com.tw/news/180271",
-   "date": "2026-11-06T01:11:05.000Z",
-   "source": "iThome",
-   "lang": "zh"
-  },
-  {
-   "title": "Anthropic推出Claude個人理財功能，可連結銀行帳戶分析收支",
-   "link": "https://www.ithome.com.tw/news/180268",
-   "date": "2026-11-06T00:11:44.000Z",
-   "source": "iThome",
-   "lang": "zh"
-  },
-  {
-   "title": "資料安全業者Sentra獲1.5億美元投資，擴大AI代理安全業務",
-   "link": "https://www.ithome.com.tw/news/180235",
-   "date": "2026-11-06T00:11:00.000Z",
-   "source": "iThome",
-   "lang": "zh"
-  },
-  {
-   "title": "英國NCSC預警2028年前AI惡意程式恐用於勒索軟體攻擊，威脅關鍵基礎設施",
-   "link": "https://www.ithome.com.tw/news/180196",
-   "date": "2026-11-06T00:11:00.000Z",
-   "source": "iThome",
-   "lang": "zh"
-  },
-  {
-   "title": "Google擴大AI基礎設施投資，首度進駐懷俄明州建資料中心",
-   "link": "https://www.ithome.com.tw/news/180286",
-   "date": "2026-11-05T17:11:08.000Z",
-   "source": "iThome",
    "lang": "zh"
   }
  ]
