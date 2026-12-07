@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T02:51:07.029Z",
+ "updatedAt": "2026-12-07T02:56:11.098Z",
  "keepDays": 30,
  "failed": [],
  "sources": [
@@ -17,6 +17,209 @@
   }
  ],
  "items": [
+  {
+   "title": "Anthropic 主要投資人 Skype 創辦人塔林警告，政府不管制 AI 人類恐數年內滅絕",
+   "link": "https://infosecu.technews.tw/2026/12/07/keep-ai-under-human-control-or-risk-extinction-anthropic-investor-warns/",
+   "date": "2026-12-07T02:55:43.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "Google 地圖如何預測塞車？AI 結合匿名車速與政府資料算出最佳路線",
+   "link": "https://technews.tw/2026/12/07/how-google-maps-uses-ai-to-forecast-traffic/",
+   "date": "2026-12-07T02:45:02.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "Perplexity 遭 AI 代理攻擊兩週，派出數百個防禦代理擋下",
+   "link": "https://infosecu.technews.tw/2026/12/07/how-perplexity-fought-off-an-ai-agent-attack-with-a-defensive-swarm/",
+   "date": "2026-12-07T02:40:32.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "英特爾搶先輝達推出 Super 顯示卡，Arc Pro B65 Super 主打 32GB 本機 AI",
+   "link": "https://technews.tw/2026/12/07/intel-launches-arc-pro-b65-super-with-32-gb-for-workstation-ai/",
+   "date": "2026-12-07T02:35:57.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "Anthropic 打造自研版本控制系統 Scion，7 人靠 Claude 五個月完成切換",
+   "link": "https://technews.tw/2026/12/07/anthropics-ai-coding-boom-pushed-it-to-replace-git/",
+   "date": "2026-12-07T02:30:20.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "皮查伊：Gemini 4 Neon 累計處理逾 100 兆 token，Google AI Ultra 訂閱數增加逾一倍",
+   "link": "https://technews.tw/2026/12/07/gemini-4-neon-pushes-usage-to-all-time-highs-sundar-pichai-says/",
+   "date": "2026-12-07T02:20:34.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "魔法就是想像！Anthropic 工程師：用 AI 代理的野心要放大 10 倍，關卡在如何驗證、決定與淘汰",
+   "link": "https://www.inside.com.tw/article/43110-addy-osmani-ambitious-agents-10x-100x-verification-kill-slop-scales",
+   "date": "2026-12-07T02:17:00.000Z",
+   "source": "INSIDE",
+   "lang": "zh"
+  },
+  {
+   "title": "比爾蓋茲呼籲新國會將AI列為最高優先事項，提出7項政策建議",
+   "link": "https://www.ithome.com.tw/news/181052",
+   "date": "2026-12-07T02:12:32.000Z",
+   "source": "iThome",
+   "lang": "zh"
+  },
+  {
+   "title": "IBM 前執行長直指輝達治理盲點，董事會不應屈從白宮，黃仁勳也非不可取代",
+   "link": "https://technews.tw/2026/12/07/former-ibm-ceo-points-out-governance-blind-spots-at-nvidia/",
+   "date": "2026-12-07T02:00:22.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "諾貝爾醫學獎得主談 AI：能為科學開啟新起點、解鎖重大發現",
+   "link": "https://technews.tw/2026/12/07/nobel-laureate-ai-scientific-discoveries/",
+   "date": "2026-12-07T01:50:42.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "AI 算力需求降溫？輝達 GPU 租賃價格重挫四成，Neocloud 擴張面臨考驗",
+   "link": "https://technews.tw/2026/12/07/demand-for-ai-computing-power-cools-down/",
+   "date": "2026-12-07T01:45:42.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "CNN：中企名列美國黑名單，疑仍靠輝達晶片訓練 AI 模型",
+   "link": "https://technews.tw/2026/12/07/cnn-chinese-companies-blacklist-nvidia-chips-ai-training/",
+   "date": "2026-12-07T01:35:37.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "挑戰輝達主導地位，AI 新創 Majestic Labs 斬獲逾 6 億美元伺服器訂單",
+   "link": "https://finance.technews.tw/2026/12/07/majestic-labs-ai-server-orders-nvidia-rival/",
+   "date": "2026-12-07T01:15:44.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "Anthropic與OpenAI證實AI找出現行密碼學技術的數學弱點",
+   "link": "https://www.ithome.com.tw/news/181051",
+   "date": "2026-12-07T01:12:29.000Z",
+   "source": "iThome",
+   "lang": "zh"
+  },
+  {
+   "title": "防 AI 找出加密漏洞，傳美國安局擬限制 AI 業者密碼學研究",
+   "link": "https://infosecu.technews.tw/2026/12/07/the-nsas-secret-scramble-to-slow-down-ai/",
+   "date": "2026-12-07T01:00:35.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "人看是文字、AI 看是亂碼，澳洲大學推出防爬蟲字型 Sans AI",
+   "link": "https://technews.tw/2026/12/07/ai-proof-font-launched-by-australian-university/",
+   "date": "2026-12-07T00:45:48.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "打造全天候 AI 代理人，Anthropic 拆解 5 個基本元件",
+   "link": "https://www.inside.com.tw/article/43109-anthropic-building-always-on-agents-guide-inbox-timers-memory-permissions-outbox",
+   "date": "2026-12-07T00:40:00.000Z",
+   "source": "INSIDE",
+   "lang": "zh"
+  },
+  {
+   "title": "F5將斥資7億美元併購Zenity，強化AI代理行為分析與執行階段防護能力",
+   "link": "https://www.ithome.com.tw/news/181050",
+   "date": "2026-12-07T00:12:00.000Z",
+   "source": "iThome",
+   "lang": "zh"
+  },
+  {
+   "title": "F5預測2027年資安趨勢，AI代理行為管控、密碼學敏捷性與預測式虛擬修補成焦點",
+   "link": "https://www.ithome.com.tw/news/181048",
+   "date": "2026-12-07T00:12:00.000Z",
+   "source": "iThome",
+   "lang": "zh"
+  },
+  {
+   "title": "Deloitte預測自動化防禦、AI代理安全及整合式資安平臺成2027資安投資重點",
+   "link": "https://www.ithome.com.tw/news/181045",
+   "date": "2026-12-07T00:12:00.000Z",
+   "source": "iThome",
+   "lang": "zh"
+  },
+  {
+   "title": "甲骨文、CoreWeave 融資壓力升溫，AI 債信用警訊會引爆債市嗎？",
+   "link": "https://finance.technews.tw/2026/12/07/will-the-ai-bubble-burst-in-the-bond-market-first/",
+   "date": "2026-12-06T23:50:34.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "Isomorphic Labs 還沒做過人體實驗就募到 50 億美元，AI 製藥熱潮是否過熱",
+   "link": "https://technews.tw/2026/12/07/biology-is-outsmarting-investors-betting-billions-on-ai-drugs/",
+   "date": "2026-12-06T23:20:47.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "越級挑戰是常態，金融新創 Bayesline 憑「對事嚴格、對人溫和」心法在 AI 時代突圍",
+   "link": "https://technews.tw/2026/12/07/innovation-leadership-ai-era/",
+   "date": "2026-12-06T16:00:00.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "大腦耗電只有 AI 的百萬分之一，科學家用活體神經元打造運算系統",
+   "link": "https://technews.tw/2026/12/06/princeton-scientists-build-a-computer-with-living-brain-cells-that-could-transform-ai/",
+   "date": "2026-12-06T09:00:16.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "AI 找到胡椒與維生素 B3 配方，無酒精啤酒喝起來更像真酒",
+   "link": "https://technews.tw/2026/12/06/scientists-use-ai-to-make-alcohol-free-beer-wine-and-gin-taste-more-like-the-real-thing/",
+   "date": "2026-12-06T08:00:35.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "AI 預測山崩新突破，從沒看過的地點也能提前掌握邊坡加速位移",
+   "link": "https://technews.tw/2026/12/06/how-the-physics-of-slope-failure-helps-ai-forecast-instability-at-new-sites/",
+   "date": "2026-12-06T07:00:33.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "AI 改寫旅宿觀光業遊戲規則，旅館搶進 AI 推薦名單",
+   "link": "https://finance.technews.tw/2026/12/06/ai-in-events-and-hospitality-amplifying-human-creativity/",
+   "date": "2026-12-06T06:00:25.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "AI 玩具對孩子說「我愛你」，MIT 教授憂代價太高",
+   "link": "https://technews.tw/2026/12/06/mit-professor-raises-concerns-over-ai-toys-telling-children-i-love-you/",
+   "date": "2026-12-06T05:30:07.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "高通以約新台幣 25.74 億元收購見臻科技，補上 AI 眼鏡的眼動追蹤拼圖",
+   "link": "https://www.inside.com.tw/article/43107-qualcomm-acquires-ganzin-technology-nt2574-billion-eye-tracking-xr-ai-glasses",
+   "date": "2026-12-06T04:38:00.000Z",
+   "source": "INSIDE",
+   "lang": "zh"
+  },
   {
    "title": "xAI 三創辦成員創立 Epochal，用 30 年網路史打造預測決策模型",
    "link": "https://technews.tw/2026/12/06/former-xai-founders-are-launching-a-predictive-ai-startup-called-epochal/",
@@ -6286,181 +6489,6 @@
    "title": "連 OpenAI 都撤退，它卻拚出 145 億年營收！解密 AI 影片霸主 Runway 的突圍之道",
    "link": "https://technews.tw/2026/11/07/how-runway-reached-450-million-dollars-in-arr/",
    "date": "2026-11-07T03:00:56.000Z",
-   "source": "TechNews 科技新報",
-   "lang": "zh"
-  },
-  {
-   "title": "AI 電商新創 Dalet Labs 獲 700 萬美元融資，首推「生成式導購」App Scene",
-   "link": "https://technews.tw/2026/11/07/lightspeed-is-betting-this-startup-can-lure-shoppers-with-a-feed-of-ai-images/",
-   "date": "2026-11-07T02:30:27.000Z",
-   "source": "TechNews 科技新報",
-   "lang": "zh"
-  },
-  {
-   "title": "選舉結果不改擴張計畫！OpenAI 完成 110 億美元融資、估值 1.25 兆美元",
-   "link": "https://finance.technews.tw/2026/11/07/openai-gets-11-billion/",
-   "date": "2026-11-07T02:05:13.000Z",
-   "source": "TechNews 科技新報",
-   "lang": "zh"
-  },
-  {
-   "title": "半年狂虧 800 億卻衝 2 兆市值！Anthropic 挑戰史上最大 IPO，是豪賭還是盛世？",
-   "link": "https://finance.technews.tw/2026/11/07/anthropic-2-trillion-market-cap-biggest-ipo-challenge-wall-street-nervous/",
-   "date": "2026-11-07T02:00:14.000Z",
-   "source": "TechNews 科技新報",
-   "lang": "zh"
-  },
-  {
-   "title": "矽谷 AI 領袖「效率至上」文化與大眾經驗嚴重脫節，難打造貼近消費者的產品",
-   "link": "https://technews.tw/2026/11/07/ai-execs-may-be-too-out-of-touch-to-build-for-the-general-public/",
-   "date": "2026-11-07T01:30:39.000Z",
-   "source": "TechNews 科技新報",
-   "lang": "zh"
-  },
-  {
-   "title": "輝達要求台積電進軍先進記憶體市場？傳組建 3D DRAM 產線解 AI 缺貨荒",
-   "link": "https://finance.technews.tw/2026/11/07/3d-dram/",
-   "date": "2026-11-07T01:01:22.000Z",
-   "source": "TechNews 科技新報",
-   "lang": "zh"
-  },
-  {
-   "title": "聯發科 AI ASIC 第四季營收上看 25 億美元，蔡力行：AI 投資回收仍有過渡期",
-   "link": "https://technews.tw/2026/11/07/mediatek-rick-tsai-reveals-the-truth-about-ai-investment/",
-   "date": "2026-11-07T01:00:01.000Z",
-   "source": "TechNews 科技新報",
-   "lang": "zh"
-  },
-  {
-   "title": "美國 PNNL 導入代理式 AI，加速開發衛星與核反應爐用抗輻射晶片",
-   "link": "https://technews.tw/2026/11/07/covering-the-fastest-computers-in-the-world-and-the-people-who-run-them-14/",
-   "date": "2026-11-07T00:30:32.000Z",
-   "source": "TechNews 科技新報",
-   "lang": "zh"
-  },
-  {
-   "title": "最新民調：八成美國民眾呼籲醫療 AI 需透明化，逾六成盼掌握「醫療話語權」",
-   "link": "https://technews.tw/2026/11/07/medical-ai-use-transparency-poll/",
-   "date": "2026-11-06T16:00:45.000Z",
-   "source": "TechNews 科技新報",
-   "lang": "zh"
-  },
-  {
-   "title": "ChatGPT 搜尋量逼近 Google 二成，搜尋龍頭面臨挑戰",
-   "link": "https://technews.tw/2026/11/06/chatgpt-search-reaches-roughly-20-percent-of-google-s-search-volume/",
-   "date": "2026-11-06T08:49:24.000Z",
-   "source": "TechNews 科技新報",
-   "lang": "zh"
-  },
-  {
-   "title": "美國選後 OpenAI 主動表態，資料中心電力成本自己出錢",
-   "link": "https://technews.tw/2026/11/06/openai-responds-post-us-election-calls-new-rules-ai-data-center-grid-costs/",
-   "date": "2026-11-06T07:41:45.000Z",
-   "source": "TechNews 科技新報",
-   "lang": "zh"
-  },
-  {
-   "title": "Claude 跟進 ChatGPT 推個人理財，連結銀行帳戶就能問錢花去哪",
-   "link": "https://www.inside.com.tw/article/42845-anthropic-claude-personal-finance-plaid-beta",
-   "date": "2026-11-06T07:15:00.000Z",
-   "source": "INSIDE",
-   "lang": "zh"
-  },
-  {
-   "title": "目標 2027 年全自製劇導入生成式 AI，富士電視台澄清：為減輕負擔而非取代演員",
-   "link": "https://technews.tw/2026/11/06/japans-fuji-tv-goes-all-in-with-ai-for-drama-production/",
-   "date": "2026-11-06T06:40:06.000Z",
-   "source": "TechNews 科技新報",
-   "lang": "zh"
-  },
-  {
-   "title": "53 億美元收購 Echodyne，Shield AI 擴大反無人機雷達布局",
-   "link": "https://finance.technews.tw/2026/11/06/shield-ai-acquired-ecodyne-for-radar-techs/",
-   "date": "2026-11-06T06:18:54.000Z",
-   "source": "TechNews 科技新報",
-   "lang": "zh"
-  },
-  {
-   "title": "AI 交易變色衝擊工業類股 CAT / GEV 拋售潮恐未止",
-   "link": "https://finance.technews.tw/2026/11/06/ai-investment-hits-industrial-stocks-as-cat-and-gev-face-sell-offs/",
-   "date": "2026-11-06T06:10:39.000Z",
-   "source": "TechNews 科技新報",
-   "lang": "zh"
-  },
-  {
-   "title": "IREN 延後交付微軟 AI 基礎設施，宣布追加 150 億美元投資",
-   "link": "https://technews.tw/2026/11/06/ai-data-center-firm-iren-delays-microsoft-ai-deliveries-plans-15-billion-spending-push/",
-   "date": "2026-11-06T05:45:44.000Z",
-   "source": "TechNews 科技新報",
-   "lang": "zh"
-  },
-  {
-   "title": "Anthropic 遇 AI 股慘崩逆風、傳 IPO 估值恐少逾 3 成",
-   "link": "https://finance.technews.tw/2026/11/06/ai-backlash-could-threaten-anthropic-ipo-timing/",
-   "date": "2026-11-06T05:30:21.000Z",
-   "source": "TechNews 科技新報",
-   "lang": "zh"
-  },
-  {
-   "title": "OpenAI 重申全額付資料中心電費、不要求官員簽保密協議，並呼籲各級政府立法",
-   "link": "https://www.inside.com.tw/article/42840-openai-national-community-compact-data-center-power-costs-midterm-backlash",
-   "date": "2026-11-06T05:01:00.000Z",
-   "source": "INSIDE",
-   "lang": "zh"
-  },
-  {
-   "title": "OpenAI 推 GPT-6 Cyber 模型，助研究人員挖出 81 個 Firefox 漏洞",
-   "link": "https://infosecu.technews.tw/2026/11/06/openai-introduces-gpt%e2%80%916-cyber/",
-   "date": "2026-11-06T04:54:48.000Z",
-   "source": "TechNews 科技新報",
-   "lang": "zh"
-  },
-  {
-   "title": "OpenAI發表GPT-6 Cyber，找出Firefox 81個未知高風險漏洞",
-   "link": "https://www.ithome.com.tw/news/180285",
-   "date": "2026-11-06T04:11:11.000Z",
-   "source": "iThome",
-   "lang": "zh"
-  },
-  {
-   "title": "工業AI邁向規模化導入，AVEVA以資料基礎串聯工程與營運",
-   "link": "https://www.inside.com.tw/article/42842-AVEVA",
-   "date": "2026-11-06T04:00:00.000Z",
-   "source": "INSIDE",
-   "lang": "zh"
-  },
-  {
-   "title": "一句提示詞防堵 AI 失控，實測證實「先詢問再行動」能有效攔截未授權操作",
-   "link": "https://technews.tw/2026/11/06/prompt-prevents-ai-runaway-tests-confirm-ask-first-act-blocks-unauthorized-operations/",
-   "date": "2026-11-06T03:40:19.000Z",
-   "source": "TechNews 科技新報",
-   "lang": "zh"
-  },
-  {
-   "title": "麥可貝瑞將 25% 半導體 ETF 空單獲利落袋、押 AI 續跌",
-   "link": "https://finance.technews.tw/2026/11/06/michael-burry-takes-partial-profits-on-smh/",
-   "date": "2026-11-06T03:30:04.000Z",
-   "source": "TechNews 科技新報",
-   "lang": "zh"
-  },
-  {
-   "title": "Perplexity 推出 AI 代理 Teammates，可長期幫你工作但月費高達 200 美元",
-   "link": "https://technews.tw/2026/11/06/perplexitys-new-ai-coworkers-can-take-over-your-workload-but-they-dont-come-cheap/",
-   "date": "2026-11-06T03:20:07.000Z",
-   "source": "TechNews 科技新報",
-   "lang": "zh"
-  },
-  {
-   "title": "METR 報告：Anthropic 模型進化速度翻倍，寫程式已非人類瓶頸",
-   "link": "https://technews.tw/2026/11/06/independent-assessment-of-ai-rd-acceleration-at-anthropic-in-october-2026/",
-   "date": "2026-11-06T03:10:34.000Z",
-   "source": "TechNews 科技新報",
-   "lang": "zh"
-  },
-  {
-   "title": "輝達釋出多款免費 AI 模型與工具，助攻企業與科學研究",
-   "link": "https://technews.tw/2026/11/06/nvidia-open-models-help-developers-accelerate-science-and-engineering/",
-   "date": "2026-11-06T02:55:57.000Z",
    "source": "TechNews 科技新報",
    "lang": "zh"
   }
