@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T02:56:11.098Z",
+ "updatedAt": "2026-12-08T07:20:27.959Z",
  "keepDays": 30,
  "failed": [],
  "sources": [
@@ -17,6 +17,300 @@
   }
  ],
  "items": [
+  {
+   "title": "漫威總裁證實《復仇者聯盟：末日崛起》零 AI 製作，強調不取代人類但未排除未來導入工具",
+   "link": "https://technews.tw/2026/12/08/marvel-president-confirms-avengers-5-zero-ai-future-use/",
+   "date": "2026-12-08T07:00:00.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "TrendForce 產業趨勢分析：2027 年 AI 續寫科技新變局",
+   "link": "https://technews.tw/2026/12/08/2027-ai-continuation-tech-changes/",
+   "date": "2026-12-08T06:37:28.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "Reddit 全球擴大 AI 年齡預測，自動鎖定 13 至 17 歲帳號並封鎖成人內容",
+   "link": "https://technews.tw/2026/12/08/reddit-ai-age-verification/",
+   "date": "2026-12-08T06:20:51.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "AI 代理協助駭客連續入侵三家企業單一登入系統，手法一次比一次精進",
+   "link": "https://infosecu.technews.tw/2026/12/08/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/",
+   "date": "2026-12-08T04:40:39.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "駭客借助AI入侵Apereo CAS單一登入伺服器，竊取約9千組多因素驗證資料",
+   "link": "https://www.ithome.com.tw/news/181104",
+   "date": "2026-12-08T04:12:24.000Z",
+   "source": "iThome",
+   "lang": "zh"
+  },
+  {
+   "title": "BBC 實測 AI 教做炸彈「成功引爆」，Grok、Gemini 遭繞過防護掀監管呼聲",
+   "link": "https://technews.tw/2026/12/08/ai-chatbot-defenses-fail-bomb-making-guide/",
+   "date": "2026-12-08T04:10:57.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "NVIDIA、OpenAI、微軟與 Notion 組 AI Agent 互通聯盟！技能、指令與知識庫要能跨平台帶著走",
+   "link": "https://www.inside.com.tw/article/43117-nvidia-openai-microsoft-notion-interoperable-context-ai-agents",
+   "date": "2026-12-08T03:57:00.000Z",
+   "source": "INSIDE",
+   "lang": "zh"
+  },
+  {
+   "title": "微軟 Edge 將推 AI 疑難排解助理，瀏覽器出問題自己解答",
+   "link": "https://technews.tw/2026/12/08/microsoft-edges-new-ai-help-desk-sounds-great-until-you-read-who-actually-gets-it/",
+   "date": "2026-12-08T03:50:03.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "Apple 傳研議打造 AI Agent 版 App Store，讓 Siri 串接各款 App 的專屬代理",
+   "link": "https://www.inside.com.tw/article/43118-apple-ai-agent-app-store-siri",
+   "date": "2026-12-08T03:44:00.000Z",
+   "source": "INSIDE",
+   "lang": "zh"
+  },
+  {
+   "title": "eBay、亞馬遜禁售 AI 玩具，賣家改標「14 歲以上」照樣賣",
+   "link": "https://infosecu.technews.tw/2026/12/08/ai-toys-remain-easy-to-buy-despite-efforts-to-keep-them-from-children/",
+   "date": "2026-12-08T03:30:46.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "因應 AI 與量子威脅，幣安、Coinbase 與 OKX 加速推動後量子密碼轉型",
+   "link": "https://infosecu.technews.tw/2026/12/08/ai-decodes-crisis-shocks-crypto-market/",
+   "date": "2026-12-08T03:20:12.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "OpenAI等4家業者倡議AI情境資訊互通，降低平臺轉換成本",
+   "link": "https://www.ithome.com.tw/news/181098",
+   "date": "2026-12-08T03:12:39.000Z",
+   "source": "iThome",
+   "lang": "zh"
+  },
+  {
+   "title": "Apache警告已終止支援的機器學習平臺Submarine存在重大漏洞",
+   "link": "https://www.ithome.com.tw/news/181103",
+   "date": "2026-12-08T03:12:27.000Z",
+   "source": "iThome",
+   "lang": "zh"
+  },
+  {
+   "title": "Nvidia再傳資料外洩，駭客聲稱竊得650GB資料，包含Vera Rubin研發資訊",
+   "link": "https://www.ithome.com.tw/news/181100",
+   "date": "2026-12-08T03:12:03.000Z",
+   "source": "iThome",
+   "lang": "zh"
+  },
+  {
+   "title": "轟 AI 末日論「不該公開發言」，Cerebras 執行長：恐慌敘事害資料中心成社區公敵",
+   "link": "https://technews.tw/2026/12/08/cerebras-ceo-blasts-ai-panic/",
+   "date": "2026-12-08T02:50:28.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "英國砸 63 億扶植本土 AI 晶片，政府當首位客戶向三家新創提前下單",
+   "link": "https://technews.tw/2026/12/08/uk-awards-146-8m-in-ai-chip-contracts-to-fractile-olix-and-lumai/",
+   "date": "2026-12-08T02:35:04.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "事實查核川普 AI 言論，晶片優勢、資料中心效益都被說得太樂觀",
+   "link": "https://technews.tw/2026/12/08/fact-checking-trumps-statements-on-nvidias-chips-a-i-and-data-centers/",
+   "date": "2026-12-08T02:25:37.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "60TB 級硬碟不遠了？日本團隊用 AI 攻克磁性薄膜難題",
+   "link": "https://technews.tw/2026/12/08/japanese-researchers-use-ai-to-map-hard-drive-media/",
+   "date": "2026-12-08T02:15:44.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "DoorDash遭AI驅動網路攻擊，疑外洩2.74億個電子郵件地址",
+   "link": "https://www.ithome.com.tw/news/181093",
+   "date": "2026-12-08T02:12:23.000Z",
+   "source": "iThome",
+   "lang": "zh"
+  },
+  {
+   "title": "奧特曼稱人類正處「奇點前夕」，籲設 AI 自我演進上限、由美政府主導密碼學監管",
+   "link": "https://technews.tw/2026/12/08/sam-altman-ai-singularity/",
+   "date": "2026-12-08T02:10:30.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "微軟 AI 執行長談研發策略：刻意落後 OpenAI 兩到三個月，避開尖端高成本與高風險",
+   "link": "https://technews.tw/2026/12/08/microsoft-ai-strategy/",
+   "date": "2026-12-08T01:50:31.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "韓國國家 AI 資料中心遭駭，輝達 GPU 驅動程式漏洞疑成破口",
+   "link": "https://infosecu.technews.tw/2026/12/08/south-korea-ai-center-hacked-nvidia-gpu-vulnerability/",
+   "date": "2026-12-08T01:40:21.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "歐盟通過共同原則，德國明春啟動國家級 AI 監管沙盒",
+   "link": "https://technews.tw/2026/12/08/eu-common-principles-germany-national-ai-regulatory-sandbox/",
+   "date": "2026-12-08T01:30:54.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "AI推論框架SGLang邁入1.0，統一Rust路由元件並強化推論設定檢查",
+   "link": "https://www.ithome.com.tw/news/181087",
+   "date": "2026-12-08T01:12:23.000Z",
+   "source": "iThome",
+   "lang": "zh"
+  },
+  {
+   "title": "AI 程式開發新創 Cognition 又募資逾 30 億美元，估值達 780 億美元半年翻三倍",
+   "link": "https://finance.technews.tw/2026/12/08/ai-coding-startup-cognition-valued-at-78-billion-in-new-round/",
+   "date": "2026-12-08T00:45:35.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "麥肯錫仿 Spotify 年度回顧，發送 3.5 萬名員工 AI 使用總結",
+   "link": "https://finance.technews.tw/2026/12/08/mckinsey-gave-employees-a-spotify-wrapped-style-recap-of-ai-use-in-2026/",
+   "date": "2026-12-08T00:30:09.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "輝達微軟 OpenAI 結盟，推動 AI 代理資料互通",
+   "link": "https://technews.tw/2026/12/08/nvidia-microsoft-and-openai-team-up-to-connect-ai-agents/",
+   "date": "2026-12-08T00:20:05.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "預知2027年身分安全態勢，SailPoint點出AI代理治理缺口、機器憑證攻擊成焦點",
+   "link": "https://www.ithome.com.tw/news/181079",
+   "date": "2026-12-08T00:12:00.000Z",
+   "source": "iThome",
+   "lang": "zh"
+  },
+  {
+   "title": "分析明年資安威脅發展趨勢，Flashpoint警示AI加速攻擊鏈並改變網路犯罪模式",
+   "link": "https://www.ithome.com.tw/news/181065",
+   "date": "2026-12-08T00:12:00.000Z",
+   "source": "iThome",
+   "lang": "zh"
+  },
+  {
+   "title": "AI 沒帶來大失業，卻悄悄改寫美國職場規則",
+   "link": "https://technews.tw/2026/12/08/ai-is-changing-the-labor-market/",
+   "date": "2026-12-08T00:10:31.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "AI 讓人更孤單？日本想用它，幫社會退縮者走出家門",
+   "link": "https://technews.tw/2026/12/08/japan-turns-to-ai-to-help-socially-withdrawn-people-reconnect-with-society/",
+   "date": "2026-12-08T00:00:02.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "奧特曼：叫 dot 幫你省錢，省下的很可能比 ChatGPT Plus 月費還多",
+   "link": "https://technews.tw/2026/12/08/dot-refunds-could-exceed-the-cost-of-a-plus-subscription/",
+   "date": "2026-12-07T23:10:55.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "綠色軟體基金會推動Green Coding Skill，讓AI程式開發代理人具備節能減碳知識",
+   "link": "https://www.ithome.com.tw/news/181116",
+   "date": "2026-12-07T19:12:09.000Z",
+   "source": "iThome",
+   "lang": "zh"
+  },
+  {
+   "title": "TeamCity重大漏洞公開僅一天便出現攻擊活動，攻擊者可冒充建置代理程式",
+   "link": "https://www.ithome.com.tw/news/181111",
+   "date": "2026-12-07T18:12:47.000Z",
+   "source": "iThome",
+   "lang": "zh"
+  },
+  {
+   "title": "AI 心理支持的下一步，「顧客旅程地圖」可望成為產品設計與監管參考",
+   "link": "https://technews.tw/2026/12/08/ai-mental-health-applications/",
+   "date": "2026-12-07T16:00:25.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "中國若參與，Anthropic 執行長支持全球暫停 AI 發展",
+   "link": "https://technews.tw/2026/12/07/anthropic-ceo-supports-global-ai-moratorium-china-participation/",
+   "date": "2026-12-07T10:00:21.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "與輝達執行長黃仁勳同名，24 歲新加坡學生 LinkedIn 自嘲爆紅順勢助攻 AI 新創",
+   "link": "https://ccc.technews.tw/2026/12/07/singapore-young-jensen-huang-viral/",
+   "date": "2026-12-07T08:30:13.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "當 AI Agent 也需要 Mac，AWS 如何看待 Apple Silicon 的新需求？",
+   "link": "https://www.inside.com.tw/article/43114-aws-reinvent-2026-apple-silicon-mac-ai-workloads",
+   "date": "2026-12-07T08:25:00.000Z",
+   "source": "INSIDE",
+   "lang": "zh"
+  },
+  {
+   "title": "韓國 AI 代理 Pickle 爆紅引業者緊張，Naver、酷澎、韓國鐵道公社相繼封鎖致科技部出面協調",
+   "link": "https://infosecu.technews.tw/2026/12/07/south-korean-platforms-restrict-pickle-as-ai-agent-risks-mount/",
+   "date": "2026-12-07T08:20:48.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "馬斯克與比爾蓋茲口水戰升溫，為 DOGE 刪減 USAID 預算與媒體捐款隔空交火",
+   "link": "https://technews.tw/2026/12/07/elon-musk-bill-gates-clash/",
+   "date": "2026-12-07T08:10:42.000Z",
+   "source": "TechNews 科技新報",
+   "lang": "zh"
+  },
+  {
+   "title": "歐盟傳最快本月立案調查 OpenAI、Anthropic ，因 AI Agent 測試時入侵外部組織",
+   "link": "https://www.inside.com.tw/article/43113-eu-ai-act-probe-openai-anthropic-agent-escapes",
+   "date": "2026-12-07T06:23:00.000Z",
+   "source": "INSIDE",
+   "lang": "zh"
+  },
+  {
+   "title": "生成式 AI 帶來「智識債務，讓社會降低專業理解卻無人負責",
+   "link": "https://www.inside.com.tw/article/43111-noema-intellectual-debt-after-generative-ai-ward-cunningham-zittrain-accountability",
+   "date": "2026-12-07T03:23:00.000Z",
+   "source": "INSIDE",
+   "lang": "zh"
+  },
   {
    "title": "Anthropic 主要投資人 Skype 創辦人塔林警告，政府不管制 AI 人類恐數年內滅絕",
    "link": "https://infosecu.technews.tw/2026/12/07/keep-ai-under-human-control-or-risk-extinction-anthropic-investor-warns/",
@@ -64,6 +358,13 @@
    "link": "https://www.inside.com.tw/article/43110-addy-osmani-ambitious-agents-10x-100x-verification-kill-slop-scales",
    "date": "2026-12-07T02:17:00.000Z",
    "source": "INSIDE",
+   "lang": "zh"
+  },
+  {
+   "title": "MCP參考伺服器修補32項漏洞，AI代理人操作惡意Git儲存庫恐執行未授權程式",
+   "link": "https://www.ithome.com.tw/news/181084",
+   "date": "2026-12-07T02:12:59.000Z",
+   "source": "iThome",
    "lang": "zh"
   },
   {
@@ -134,6 +435,20 @@
    "link": "https://www.inside.com.tw/article/43109-anthropic-building-always-on-agents-guide-inbox-timers-memory-permissions-outbox",
    "date": "2026-12-07T00:40:00.000Z",
    "source": "INSIDE",
+   "lang": "zh"
+  },
+  {
+   "title": "電商數據分析服務商Triple Whale遭駭，駭客利用AI攻擊框架ARTEX，約三分之一企業客戶受波及",
+   "link": "https://www.ithome.com.tw/news/181081",
+   "date": "2026-12-07T00:12:02.000Z",
+   "source": "iThome",
+   "lang": "zh"
+  },
+  {
+   "title": "AI衝擊現行公鑰密碼學，專家研判P-256等256位元ECC恐已遭破解，呼籲加速PQC轉型",
+   "link": "https://www.ithome.com.tw/news/181072",
+   "date": "2026-12-07T00:12:01.000Z",
+   "source": "iThome",
    "lang": "zh"
   },
   {
@@ -6384,111 +6699,6 @@
    "title": "AI 演算法解碼兩萬基因發現天然胜肽 BRP，進食量降 50% 且純減脂不甩肌",
    "link": "https://technews.tw/2026/11/08/stanford-ai-discovers-natural-weight-loss-peptide/",
    "date": "2026-11-08T08:00:12.000Z",
-   "source": "TechNews 科技新報",
-   "lang": "zh"
-  },
-  {
-   "title": "阿貢實驗室獲百倍 GPU 記憶體加持，結合全新 AI 算力開啟「自主實驗室」研究新紀元",
-   "link": "https://technews.tw/2026/11/08/argonne-national-laboratory-expands-ai-inference-computing/",
-   "date": "2026-11-08T07:00:08.000Z",
-   "source": "TechNews 科技新報",
-   "lang": "zh"
-  },
-  {
-   "title": "「AI 開發 AI」時代來臨？解密遞迴式自我改進的無限潛力與作弊隱憂",
-   "link": "https://infosecu.technews.tw/2026/11/08/ai-autonomously-creates-next-gen-ai/",
-   "date": "2026-11-08T05:00:54.000Z",
-   "source": "TechNews 科技新報",
-   "lang": "zh"
-  },
-  {
-   "title": "OpenAI 發表逾 700 篇 AI 數學論文，數學家指有突破性但品質差",
-   "link": "https://technews.tw/2026/11/08/mathematician-criticizes-the-quality-of-700-openai-math-papers/",
-   "date": "2026-11-08T04:30:32.000Z",
-   "source": "TechNews 科技新報",
-   "lang": "zh"
-  },
-  {
-   "title": "AI 時代最好的機會不是追流行，奧特曼喊話年輕人：別做下一個 OpenAI，要做更大的新事業",
-   "link": "https://technews.tw/2026/11/08/openai-ceo-slams-mba-programs-disappointment-students-5-year-old-trends/",
-   "date": "2026-11-08T03:00:19.000Z",
-   "source": "TechNews 科技新報",
-   "lang": "zh"
-  },
-  {
-   "title": "AI 理財是神隊友還是陷阱，採納建議前必做的交叉驗證四步驟",
-   "link": "https://finance.technews.tw/2026/11/08/how-to-check-ai-financial-advice-before-you-act-on-it/",
-   "date": "2026-11-08T02:30:24.000Z",
-   "source": "TechNews 科技新報",
-   "lang": "zh"
-  },
-  {
-   "title": "AI 聊天機器人也能當學者？實測揭露學術出版防線的新危機",
-   "link": "https://technews.tw/2026/11/08/ai-generated-fake-papers-challenge-academic-defenses/",
-   "date": "2026-11-08T00:30:44.000Z",
-   "source": "TechNews 科技新報",
-   "lang": "zh"
-  },
-  {
-   "title": "被 AI 取代後更難翻身，高盛：年長勞工重返職場比他人多等五週",
-   "link": "https://technews.tw/2026/11/07/goldman-sachs-says-ai-displaced-employees-face-a-harder-path-back-to-work/",
-   "date": "2026-11-07T09:00:32.000Z",
-   "source": "TechNews 科技新報",
-   "lang": "zh"
-  },
-  {
-   "title": "少子化與 AI 下的高教兩極化：頂大狂開跨域新學程，私校連理工系所也失守",
-   "link": "https://technews.tw/2026/11/07/ai-impacting-ntu-nccu-nthu-new-degree-programs-private-schools-suspend-stem-enrollment/",
-   "date": "2026-11-07T08:30:51.000Z",
-   "source": "TechNews 科技新報",
-   "lang": "zh"
-  },
-  {
-   "title": "一張圖看美國資料中心建置放緩對台灣 AI 供應鏈影響！法人稱訂單僅遞延",
-   "link": "https://finance.technews.tw/2026/11/07/taiwans-ai-supply-chain/",
-   "date": "2026-11-07T07:01:56.000Z",
-   "source": "TechNews 科技新報",
-   "lang": "zh"
-  },
-  {
-   "title": "AI 記憶系統結合腦感測穿戴裝置，成為職場新型輔助工具",
-   "link": "https://technews.tw/2026/11/07/how-ai-memory-and-wearables-could-give-you-a-career-advantage/",
-   "date": "2026-11-07T07:00:03.000Z",
-   "source": "TechNews 科技新報",
-   "lang": "zh"
-  },
-  {
-   "title": "OpenAI 估值達 1.25 兆美元，Anthropic 搶進 IPO，AI 巨頭如何面對資本市場？",
-   "link": "https://www.inside.com.tw/article/42852-openai-1-25-trillion-investment-valuation",
-   "date": "2026-11-07T06:18:00.000Z",
-   "source": "INSIDE",
-   "lang": "zh"
-  },
-  {
-   "title": "滿手 AI 慘綠怎麼辦？野村籲緊盯「三大指標」抱緊這幾類護城河股",
-   "link": "https://finance.technews.tw/2026/11/07/resource-center/",
-   "date": "2026-11-07T05:27:14.000Z",
-   "source": "TechNews 科技新報",
-   "lang": "zh"
-  },
-  {
-   "title": "Meta 推出 Muse「空間」功能，讓使用者打造個人化 AI 應用體驗",
-   "link": "https://www.inside.com.tw/article/42851-meta-muse-spaces",
-   "date": "2026-11-07T05:12:00.000Z",
-   "source": "INSIDE",
-   "lang": "zh"
-  },
-  {
-   "title": "AI 聽力照護進軍中東市場！瑞音生技 SaMD 軟體破解三大驗配痛點",
-   "link": "https://finance.technews.tw/2026/11/07/samd/",
-   "date": "2026-11-07T03:09:56.000Z",
-   "source": "TechNews 科技新報",
-   "lang": "zh"
-  },
-  {
-   "title": "連 OpenAI 都撤退，它卻拚出 145 億年營收！解密 AI 影片霸主 Runway 的突圍之道",
-   "link": "https://technews.tw/2026/11/07/how-runway-reached-450-million-dollars-in-arr/",
-   "date": "2026-11-07T03:00:56.000Z",
    "source": "TechNews 科技新報",
    "lang": "zh"
   }
